@@ -1,0 +1,47 @@
+@import '../../styles/variables';
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background-color: $color-bg-main;
+  border-radius: $border-radius-lg;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: $color-text-quaternary;
+  margin-bottom: 8px;
+}
+
+.card-value {
+  font-size: 30px;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.card-percentage {
+  font-size: 14px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  display: flex;
+  align-items: center;
+  margin-top: 4px;
+
+  &.positive {
+    color: $color-success-primary;
+  }
+
+  &.negative {
+    color: $color-error-primary;
+  }
+}

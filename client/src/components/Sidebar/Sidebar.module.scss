@@ -1,0 +1,50 @@
+@import '../../styles/variables';
+
+.sidebar {
+  display: 'flex';
+  flex-direction: 'column';
+  align-items: 'center';
+  flex-shrink: 0;
+  width: $sidebar-width;
+  border-right: 1px solid $color-gray-200;
+  padding-top: 20px;
+  background-color: $color-bg-main;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background-color: $color-bg-brand;
+  border-radius: $border-radius-md;
+  margin-bottom: 32px; // Примерный отступ, можно уточнить по Figma
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.nav-item {
+  width: 100%;
+}
+
+.nav-link {
+  @include flex-center();
+  width: 100%;
+  height: 48px; // Примерная высота для иконок меню
+  color: $color-text-quaternary;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: $color-gray-100;
+  }
+
+  &.active {
+    color: $color-bg-brand;
+    background-color: $color-gray-100;
+    border-left: 2px solid $color-bg-brand; // Индикатор активного пункта
+  }
+}

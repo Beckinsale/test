@@ -1,0 +1,25 @@
+@import '../../styles/variables';
+
+.header {
+  height: $header-height;
+  background-color: $color-bg-main;
+  border-bottom: 1px solid $color-gray-200;
+  flex-shrink: 0;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-title {
+  @include text-display-xs-semibold(); // Используем наш миксин для заголовка
+  color: $color-text-primary;
+  margin: 0;
+}
+
+.user-profile-placeholder {
+  width: 100px;
+  height: 40px;
+  background-color: $color-gray-100;
+  border-radius: $border-radius-md;
+}
